@@ -3,3 +3,4 @@ coverage
 logs
 drizzle
 package-lock.json
+*.log

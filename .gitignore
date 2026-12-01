@@ -1,2 +1,4 @@
 node_modules
 instructions.txt
+.env
+.env.*
